@@ -8,7 +8,7 @@ class test_search:
     def setup_method(self):
         self.driver = create_driver()
         self.search_page = SearchPage(self.driver)
-        self.driver.get("http://localhost/litecart/")
+        self.driver.get("https://www.daraz.com.np/#?")
 
     def teardown_method(self):
         self.driver.quit()
@@ -23,4 +23,4 @@ def test_search_product(self, search_data):
         self.search_page.search_product(search_data["product_name"])
 
 
-    expect Exception as e
+    expect Exception as 
